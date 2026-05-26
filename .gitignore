@@ -1,0 +1,19 @@
+# Local .terraform directory
+.terraform/
+.terraform.lock.hcl
+
+# Production sub-modules
+**/.terraform/*
+
+# State files and backups
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variables
+*.tfvars
+*.tfvars.json
